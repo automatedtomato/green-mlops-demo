@@ -1,0 +1,7 @@
+torch>=2.0.0
+torchvision>=0.15.0
+codecarbon>=2.3.0
+pynvml>=11.0.0
+onnx>=1.14.0
+onnxruntime>=1.16.0
+mlflow>=2.9.0

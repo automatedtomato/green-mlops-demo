@@ -1,0 +1,22 @@
+{
+  "per_inference": {
+    "fp32_energy_wh": 0.00011287338011381659,
+    "int8_energy_wh": 5.569025504600583e-05,
+    "fp32_carbon_g": 5.478783572020566e-05,
+    "int8_carbon_g": 2.7031604277290863e-05,
+    "energy_reduction_pct": 50.661302966341395,
+    "carbon_reduction_pct": 50.661302966341395,
+    "latency_reduction_pct": 55.705733337351134
+  },
+  "sci_per_1000_inferences": {
+    "fp32_sci_kgco2e": 4.853555344894113e-08,
+    "int8_sci_kgco2e": 2.3946809669782506e-08,
+    "note": "M (embodied carbon) excluded. SCI is underestimated."
+  },
+  "annual_scale": {
+    "daily_inferences": 10000,
+    "fp32_co2_kg": 0.17715477008863514,
+    "int8_co2_kg": 0.08740585529470615,
+    "savings_co2_kg": 0.08974891479392899
+  }
+}
